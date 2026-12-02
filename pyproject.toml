@@ -1,14 +1,4 @@
-[project]
-name = "warmtewinkel-agentic-training"
-version = "1.0.0"
-description = "Oefenrepo voor de 1-daagse training Agentic Programming"
-requires-python = ">=3.11"
-dependencies = [
-    "python-dotenv>=1.0",
-    "pyyaml>=6.0",
-    "pytest>=8.0",
-]
-
+# Draai alles met py, zonder virtuele omgeving en zonder extra pakketten (alleen pytest).
 [tool.pytest.ini_options]
 testpaths = ["exercises/ex05_review"]
 pythonpath = ["."]

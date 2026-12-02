@@ -76,7 +76,7 @@ py -m pip install --user pytest
 
 We gebruiken bewust geen virtuele omgeving (`.venv`): op beheerde laptops blokkeert Windows daar vaak de `python.exe`. Staat er vooraan je terminalregel een naam tussen haakjes, zoals `(.venv)`? Typ dan eerst `deactivate`.
 
-Vraag daarna aan Copilot: *“Draai `py check_setup.py --agent` en vertel me de uitkomst.”* Bekijk samen of het commando echt is uitgevoerd. Laat de uitvoer aan de trainer zien. De checker controleert lokale vereisten, niet zelfstandig je Copilot-licentie of toolgebruik.
+Vraag daarna aan Copilot: *“Lees check_setup.py. Wat controleert het? Wijzig niets.”* Wil hij het script draaien? Kies **Skip**: op beheerde laptops blokkeert de beveiliging Python dat Copilot start. Vandaag geldt daarom: **Copilot schrijft, jij draait**, in de terminal van VS Code. Laat de uitvoer van je eigen `py check_setup.py` aan de trainer zien. De checker controleert lokale vereisten, niet zelfstandig je Copilot-licentie of toolgebruik.
 
 Er zijn geen losse modelaccounts of API-sleutels nodig. Vandaag gebruiken we standaard simulatie en uitsluitend synthetische oefendata.
 
@@ -126,7 +126,7 @@ Een commando bestaat uit een programma, een opdracht en opties: in `git commit -
 | `-u origin` | Onthoud dat deze branch naar jouw fork gaat | `git push -u origin fix-omzet` |
 | `-v` | *verbose*: toon meer, hier de adressen | `git remote -v` |
 | `--oneline -3` | Eén regel per commit, alleen de laatste drie | `git log --oneline -3` |
-| `--mode`, `--only`, `--evidence`, `--agent` | Opties van onze eigen scripts; ze kiezen een variant | `data_flow.py --mode aggregate` |
+| `--mode`, `--only`, `--evidence` | Opties van onze eigen scripts; ze kiezen een variant | `data_flow.py --mode aggregate` |
 | `-q` | *quiet*: minder uitvoer | `py -m pytest -q` |
 
 ## Git-spiekbriefje

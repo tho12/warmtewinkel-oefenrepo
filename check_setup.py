@@ -1,10 +1,9 @@
 """Controleer je setup tijdens het gezamenlijke installatieblok.
 
-    py check_setup.py            # zelf draaien
-    py check_setup.py --agent    # laat je coding agent dit draaien (bewijs dat tool calls werken)
+    py check_setup.py            # zelf draaien, in de terminal van VS Code
 
 Dit controleert lokale tools, database, simulatie en GitHub CLI. Geen model-API-account nodig.
-Met --agent wordt alleen lokaal .setup_ok geschreven. Toon de uitvoer aan de trainer.
+Toon de uitvoer aan de trainer. Python draai je vandaag zelf; Copilot schrijft, jij draait.
 """
 
 from __future__ import annotations
@@ -104,8 +103,7 @@ def main() -> None:
         (ROOT / ".setup_ok").write_text("ok\n", encoding="utf-8")
         print("Setup-check geslaagd. Controleer in Copilot Chat dat de agent dit commando daadwerkelijk uitvoerde; --agent alleen bewijst dat niet.")
     else:
-        print("Laat nu Copilot in VS Code dit script draaien: vraag hem 'Draai `py check_setup.py --agent` "
-              "en vertel me de uitkomst.'")
+        print("Klaar voor vandaag. Python draai je zelf in deze terminal; Copilot schrijft de code.")
 
 
 if __name__ == "__main__":
