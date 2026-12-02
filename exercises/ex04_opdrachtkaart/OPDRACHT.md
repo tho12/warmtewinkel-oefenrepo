@@ -4,7 +4,7 @@ Gebruik voor alle stappen GitHub Copilot in VS Code. Open de hoofdmap van je for
 
 ## 1 Een kleine wijziging met een opdrachtkaart
 
-Kies de volgende uitbreiding van jullie product (versie 3 in [`exercises/product/PRODUCT.md`](../product/PRODUCT.md)). Geen product, of wil je eerst los oefenen? Kies dan `tickets_per_week()` met een test, een klein klachtenrapport, of een controle op lege tickets.
+Kies de volgende uitbreiding van jullie product (slide "Versie 3"). Geen product, of wil je eerst los oefenen? Kies dan `tickets_per_week()` met een test, een klein klachtenrapport, of een controle op lege tickets.
 Vul `OPDRACHTKAART.md` in of gebruik de builder in het deck. Geef expliciet aan welke bestanden bij de taak horen.
 
 Laat Copilot eerst een plan maken via Plan of `/plan`. Als die optie ontbreekt, gebruik Ask met de relevante bestanden als context. Beoordeel de scope; ga daarna naar Agent om uit te voeren.

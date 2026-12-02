@@ -57,4 +57,4 @@ Groene tests geven alleen zekerheid over wat ze daadwerkelijk controleren.
 
 ## 6. Daarna: jullie eigen product
 
-Pas dezelfde vier vragen toe op jullie product. Zie het onderdeel Review in [`exercises/product/PRODUCT.md`](../product/PRODUCT.md): controleer één getal of bewering tegen de bron, schrijf één controle die blijft draaien, en laat een ander duo het product testen.
+Pas dezelfde vier vragen toe op jullie product. Zie de slide "Dezelfde routine, nu op jullie product": controleer één getal of bewering tegen de bron, schrijf één controle die blijft draaien, en laat een ander duo het product testen.

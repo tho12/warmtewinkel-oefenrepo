@@ -2,7 +2,7 @@
 
 Alles gebeurt met Copilot in VS Code. Geen losse modelaccounts of API-sleutels. Copilot kiest het model zelf via Copilot Fusion; jullie kiezen geen model. Werk in duo's op één laptop, zodat de AI credits van Copilot Free genoeg zijn.
 
-De hoofdopdracht van blok 2 is **versie 1 van jullie product**: zie [`exercises/product/PRODUCT.md`](../product/PRODUCT.md). De twee oefeningen hieronder zijn bouwstenen daarvoor. Gebruik ze als je het principe eerst los wilt zien, of als naslag.
+De hoofdopdracht van blok 2 is **versie 1 van jullie product**: zie de slide "Versie 1". De twee oefeningen hieronder zijn bouwstenen daarvoor. Gebruik ze als je het principe eerst los wilt zien, of als naslag.
 
 ## Waar gaat mijn CSV heen?
 
