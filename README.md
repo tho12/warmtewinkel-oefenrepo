@@ -82,7 +82,7 @@ Er zijn geen losse modelaccounts of API-sleutels nodig. Vandaag gebruiken we sta
 | --- | --- | --- |
 | `exercises/ex00_start/` | Git-opfrisser (`GIT_OPFRISSER.md`) en eerste opdracht met Copilot | 0 |
 | `llm.py`, `fixtures/` | Standaard simulatie; optionele live modelverbinding via `.env` | 3 |
-| `exercises/product/` | Werkblad (`MIJN_PRODUCT.md`) en begrippen (`BEGRIPPEN.md`) bij de productopdracht; de opdracht zelf staat op de slides | 2 t/m 7 |
+| `exercises/product/` | Begrippen (`BEGRIPPEN.md`) bij de productopdracht; de opdracht zelf staat op de slides | 2 t/m 7 |
 | `exercises/skills/` | Twee WarmteWinkel-skills om te lezen en te beoordelen vóór je installeert | 4 |
 | `data/crm_accounts.csv` | CRM-export met accounts: andere begrippen dan de database (ontologie) | 3 |
 | `exercises/ex02_context/` | Bouwstenen: CSV-datastroom en JSON controleren | 2 |
@@ -90,7 +90,6 @@ Er zijn geen losse modelaccounts of API-sleutels nodig. Vandaag gebruiken we sta
 | `evals/evals.py` | 8 gewone vragen en 5 moeilijke gevallen, inclusief prompt injection | aan het eind, als er tijd is |
 | `exercises/ex04_opdrachtkaart/` | Opdrachtkaart, projectregels, skills.sh en gezamenlijke skill-review | 4 |
 | `exercises/ex05_review/` | Werkende maar foute code reviewen en herstellen | 5 |
-| `exercises/ex06_sprint/` | Drie tracks en drie extra keuzes | 6 |
 | `exercises/ex07_rag/` | RAG: zoeken in de FAQ (`data/faq`) en antwoorden mét bron; route B van productversie 2 | 3 / 6 |
 | `traces/` | Uitgewerkte agent-trace, stap voor stap | 3 |
 | `data/` | `warmtewinkel.db` (SQLite), de FAQ (`faq/`) en de CRM-export | |
