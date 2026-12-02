@@ -10,13 +10,31 @@ import re
 import urllib.request
 import urllib.error
 from urllib.parse import urlsplit
-from dotenv import load_dotenv
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 ROOT = Path(__file__).parent
 FIXTURES_DIR = ROOT / "fixtures"
-load_dotenv(ROOT / ".env", override=False)
+
+
+def _load_env(path: Path) -> None:
+    """Lees .env als die bestaat. Gebruikt python-dotenv als dat er is, anders een eenvoudige parser."""
+    try:
+        from dotenv import load_dotenv
+    except ImportError:
+        if not path.exists():
+            return
+        for line in path.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, _, value = line.partition("=")
+            os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+        return
+    load_dotenv(path, override=False)
+
+
+_load_env(ROOT / ".env")
 @dataclass
 class Reply:
     """Wat het model teruggaf, in een vorm die niet van de provider afhangt."""
