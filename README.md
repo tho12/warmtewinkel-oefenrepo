@@ -23,8 +23,8 @@ node --version
 Krijg je een versienummer, dan is het programma er. Krijg je een rode melding dat de naam *niet wordt herkend*, installeer dan alleen dat programma:
 
 ```powershell
-winget install -e --id Git.Git
-winget install -e --id Python.Python.3.12
+winget install -e --id Git.Git --scope user
+winget install -e --id Python.Python.3.12 --scope user
 winget install -e --id GitHub.cli
 winget install -e --id OpenJS.NodeJS.LTS
 ```
@@ -37,7 +37,7 @@ Nog steeds *niet herkend*? Sluit echt álle VS Code-vensters (*File → Exit*). 
 $env:Path = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User")
 ```
 
-Dit werkt alleen voor deze terminal; na een herstart van VS Code is het vanzelf goed. Node moet minimaal versie 18 zijn voor onze vastgezette skills-CLI. Python is de officiële versie van python.org; je start hem met `py`.
+Dit werkt alleen voor deze terminal; na een herstart van VS Code is het vanzelf goed. Node moet minimaal versie 18 zijn voor onze vastgezette skills-CLI. Python is de officiële versie van python.org; je start hem met `py`. Git en Python installeer je alleen voor jouw account (`--scope user`). GitHub CLI en Node.js hebben alleen een installatie voor de hele laptop; daarvoor kan Windows om toestemming vragen.
 
 Geen installatierechten of werkt `winget` niet? De trainer helpt, eventueel met de installers van [Git](https://git-scm.com), [Python](https://www.python.org/downloads/windows/), [GitHub CLI](https://cli.github.com) en [Node.js](https://nodejs.org).
 
@@ -114,7 +114,8 @@ Een commando bestaat uit een programma, een opdracht en opties: in `git commit -
 | `"..."` | Tekst met spaties als één geheel | `git commit -m "Eerste notitie"` |
 | `<...>` | Vul zelf in, zonder `< >` | `git restore <bestand>` |
 | `--version` | Toon de geïnstalleerde versie | `git --version` |
-| `-e`, `--id` (winget) | Precies deze naam; welk pakket | `winget install -e --id Git.Git` |
+| `-e`, `--id` (winget) | Precies deze naam; welk pakket | `winget install -e --id Git.Git --scope user` |
+| `--scope user` (winget) | Installeer alleen voor jouw account, zonder beheerdersrechten | `winget install -e --id Python.Python.3.12 --scope user` |
 | `--clone` | Fork ook meteen naar je laptop halen | `gh repo fork … --clone` |
 | `py` | Start Python en voer een script uit | `py check_setup.py` |
 | `-m` (bij py) | Start een module, zoals pip of pytest | `py -m pytest exercises/ex05_review -q` |
