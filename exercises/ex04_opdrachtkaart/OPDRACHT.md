@@ -7,7 +7,7 @@ Gebruik voor alle stappen GitHub Copilot in VS Code. Open de hoofdmap van je for
 Kies de volgende uitbreiding van jullie product (slide "Versie 3"). Geen product, of wil je eerst los oefenen? Kies dan `tickets_per_week()` met een test, een klein klachtenrapport, of een controle op lege tickets.
 Vul `OPDRACHTKAART.md` in of gebruik de builder in het deck. Geef expliciet aan welke bestanden bij de taak horen.
 
-Laat Copilot eerst een plan maken via Plan of `/plan`. Als die optie ontbreekt, gebruik Ask met de relevante bestanden als context. Beoordeel de scope; ga daarna naar Agent om uit te voeren.
+Laat Copilot eerst een plan maken in **Plan**. Beoordeel de scope; klik daarna **Start Implementation** of kies **Interactive** om uit te voeren.
 Handmatige goedkeuringen blijven aan. Bekijk commando's en wijzigingsvoorstellen; een instructie is geen technische begrenzing.
 
 Werk de kaart uit en vergelijk daarna met je buur: welke aanname moest je verduidelijken? Wat bewijst jouw controle?
@@ -26,7 +26,7 @@ Voorbeelden: `AGENTS.example.md`, `copilot-instructions.example.md` en `sql.inst
 
 Kies voor deze eerste vergelijking bij voorkeur de brede `.github/copilot-instructions.md`-regel. Kies je `applyTo`, voeg dan in beide chats hetzelfde passende `.sql`- of `.py`-bestand expliciet als context toe. Alleen een query vragen is niet genoeg.
 
-1. Nieuwe chat in Agent: `Schrijf een SQL-query voor de omzet per maand.` Bewaar het resultaat.
+1. Nieuwe chat in Interactive: `Schrijf een SQL-query voor de omzet per maand.` Bewaar het resultaat.
 2. Zet één regel in een van de drie bestanden, bijvoorbeeld: *Noem bij elke SQL-query de gebruikte tabellen.*
 3. Nieuwe chat, exact dezelfde vraag. Wat veranderde?
 4. Bekijk waar mogelijk welke instructiebestanden Copilot als gebruikt toont. Gedrag alleen bewijst niet dat het bestand geladen is.

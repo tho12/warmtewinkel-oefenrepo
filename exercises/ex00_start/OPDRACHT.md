@@ -2,7 +2,7 @@
 
 Na de gezamenlijke setup werk je in een duo op één laptop, zodat jullie de AI credits van Copilot Free delen. Wissel halverwege wie typt. Vanochtend zijn er geen scores of claims.
 
-Open je eigen fork via **File → Open Folder**. Open Copilot Chat en kies **Agent**.
+Open je eigen fork via **File → Open Folder**. Open Copilot Chat en kies **Interactive**.
 Houd handmatige goedkeuringen aan. Bekijk voorgestelde commando's vóór je ze toestaat.
 Een prompt met “alleen lezen” is geen sandbox; controleer dat de database read-only wordt geopend.
 

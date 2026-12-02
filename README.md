@@ -60,7 +60,7 @@ git config user.name "Voornaam Achternaam"
 git config user.email "jij@voorbeeld.nl"
 ```
 
-Open de map in VS Code via **File → Open Folder**. Meld je bij GitHub Copilot aan met het account waarvoor de organisatie toegang heeft geregeld. Open Copilot Chat, controleer **Agent** en houd handmatige goedkeuringen aan. VS Code is onze app; Copilot CLI en de aparte Visual Studio IDE zijn niet nodig.
+Open de map in VS Code via **File → Open Folder**. Meld je bij GitHub Copilot aan met het account waarvoor de organisatie toegang heeft geregeld. Open Copilot Chat, kies **Interactive** (Autopilot gebruiken we niet) en houd handmatige goedkeuringen aan. VS Code is onze app; Copilot CLI en de aparte Visual Studio IDE zijn niet nodig.
 
 ### 3. Samen controleren
 
