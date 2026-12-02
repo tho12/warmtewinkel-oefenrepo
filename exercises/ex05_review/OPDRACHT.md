@@ -4,7 +4,7 @@ Een coding agent heeft `revenue.py` geschreven: omzet per klant, inclusief verze
 Hij meldde: *"Klaar! Alle tests slagen."* Dat klopt:
 
 ```bash
-uv run pytest exercises/ex05_review -q
+py -m pytest exercises/ex05_review -q
 ```
 
 Commit eerst je huidige stand: `git add -A` en daarna `git commit -m "start blok 5"`. Dan kun je straks terug.
@@ -37,7 +37,7 @@ Controleer de diff voordat je accepteert. Is je onafhankelijke test nu groen? En
 
 ## 4. Terugdraaien
 
-Draai na je herstelcommit `uv run exercises/ex05_review/simulate_bad_change.py`. Dit maakt bewust een foutieve wijziging en commit die. Bekijk `git show HEAD`. Wat is er stilletjes veranderd?
+Draai na je herstelcommit `py exercises/ex05_review/simulate_bad_change.py`. Dit maakt bewust een foutieve wijziging en commit die. Bekijk `git show HEAD`. Wat is er stilletjes veranderd?
 Draai het terug:
 
 ```bash

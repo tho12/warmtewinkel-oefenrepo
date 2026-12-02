@@ -1,7 +1,7 @@
 """Blok 5, stap 4: bootst een tweede agent-wijziging na die stilletjes gedrag verandert.
 
 Deelnemers draaien dit NA hun herstel:
-    uv run exercises/ex05_review/simulate_bad_change.py
+    py exercises/ex05_review/simulate_bad_change.py
 
 Het script verandert het statusfilter in revenue.py en commit dat als 'refactor'.
 Opdracht: vind wat er veranderd is (git log, git show) en draai het terug (git revert HEAD).

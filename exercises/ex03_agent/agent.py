@@ -1,7 +1,7 @@
 """Blok 3: bouw je eigen agent. Een agent = een LLM met tools in een loop.
 
-Draai:   uv run exercises/ex03_agent/agent.py "Hoeveel klanten heeft WarmteWinkel?"
-Evals:   uv run evals/evals.py
+Draai:   py exercises/ex03_agent/agent.py "Hoeveel klanten heeft WarmteWinkel?"
+Evals:   py evals/evals.py
 
 De loop:
     vraag -> model -> wil het een tool? -> ja: uitvoeren, resultaat terug in de berichten, opnieuw

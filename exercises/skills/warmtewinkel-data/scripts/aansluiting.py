@@ -1,6 +1,6 @@
 """Aansluitcijfers voor WarmteWinkel: tellingen en omzet, alleen-lezen.
 
-Draai:  uv run exercises/skills/warmtewinkel-data/scripts/aansluiting.py
+Draai:  py exercises/skills/warmtewinkel-data/scripts/aansluiting.py
 """
 import sqlite3
 from pathlib import Path

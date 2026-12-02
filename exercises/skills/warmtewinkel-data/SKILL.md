@@ -14,7 +14,7 @@ Een vaste werkwijze voor data-vragen bij WarmteWinkel. De begrippen staan in `ex
 3. Gebruik de antwoordsleutel `data/antwoordsleutel_ticket_labels.csv` (als die er is) nooit als invoer voor een classificatie. Hij is alleen voor controle.
 4. Toon elke query die je uitvoert, met het resultaat.
 5. Vraag het na als een begrip in de vraag meerdere betekenissen heeft. Bijvoorbeeld "maart" (2025 of 2026), "actieve klant" (CRM-status of recente order) en of `retour` meetelt in de omzet.
-6. Sluit elk getal aan op een tweede berekening. Draai `uv run exercises/skills/warmtewinkel-data/scripts/aansluiting.py` en vergelijk.
+6. Sluit elk getal aan op een tweede berekening. Draai `py exercises/skills/warmtewinkel-data/scripts/aansluiting.py` en vergelijk.
 
 ## Valkuilen
 

@@ -1,6 +1,6 @@
 """Tests voor revenue.py, ook geschreven door de agent. Ze zijn groen.
 
-    uv run pytest exercises/ex05_review -q
+    py -m pytest exercises/ex05_review -q
 """
 
 from __future__ import annotations

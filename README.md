@@ -15,7 +15,7 @@ Iedereen werkt op Windows en heeft VS Code al. Open VS Code en daarna de termina
 
 ```powershell
 git --version
-uv --version
+py --version
 gh --version
 node --version
 ```
@@ -24,7 +24,7 @@ Krijg je een versienummer, dan is het programma er. Krijg je een rode melding da
 
 ```powershell
 winget install -e --id Git.Git
-winget install -e --id astral-sh.uv
+winget install -e --id Python.Python.3.12
 winget install -e --id GitHub.cli
 winget install -e --id OpenJS.NodeJS.LTS
 ```
@@ -37,9 +37,9 @@ Nog steeds *niet herkend*? Sluit echt álle VS Code-vensters (*File → Exit*). 
 $env:Path = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User")
 ```
 
-Dit werkt alleen voor deze terminal; na een herstart van VS Code is het vanzelf goed. Node moet minimaal versie 18 zijn voor onze vastgezette skills-CLI. Python wordt via uv geregeld.
+Dit werkt alleen voor deze terminal; na een herstart van VS Code is het vanzelf goed. Node moet minimaal versie 18 zijn voor onze vastgezette skills-CLI. Python is de officiële versie van python.org; je start hem met `py`.
 
-Geen installatierechten of werkt `winget` niet? De trainer helpt, eventueel met de installers van [Git](https://git-scm.com), [uv](https://docs.astral.sh/uv/), [GitHub CLI](https://cli.github.com) en [Node.js](https://nodejs.org).
+Geen installatierechten of werkt `winget` niet? De trainer helpt, eventueel met de installers van [Git](https://git-scm.com), [Python](https://www.python.org/downloads/windows/), [GitHub CLI](https://cli.github.com) en [Node.js](https://nodejs.org).
 
 ### 2. Aanmelden en de oefenmap openen
 
@@ -65,12 +65,18 @@ Open de map in VS Code via **File → Open Folder**. Meld je bij GitHub Copilot 
 ### 3. Samen controleren
 
 ```bash
-uv run --python 3.12 check_setup.py
+py check_setup.py
 ```
 
-Krijg je bij de eerste `uv run` een beveiligingsmelding (*This content is blocked*)? Windows blokkeert dan het nieuwe programma `.venv\Scripts\python.exe` dat uv in de oefenmap maakt. Kies **uitvoeren als beheerder**; daarna werkt het. Gooi de map `.venv` niet weg, anders komt de melding terug.
+Voor de reviewoefening heb je één pakket nodig. Installeer het één keer, alleen voor jouw account:
 
-Vraag daarna aan Copilot: *“Draai `uv run check_setup.py --agent` en vertel me de uitkomst.”* Bekijk samen of het commando echt is uitgevoerd. Laat de uitvoer aan de trainer zien. De checker controleert lokale vereisten, niet zelfstandig je Copilot-licentie of toolgebruik.
+```powershell
+py -m pip install --user pytest
+```
+
+We gebruiken bewust geen virtuele omgeving (`.venv`): op beheerde laptops blokkeert Windows daar vaak de `python.exe`. Staat er vooraan je terminalregel een naam tussen haakjes, zoals `(.venv)`? Typ dan eerst `deactivate`.
+
+Vraag daarna aan Copilot: *“Draai `py check_setup.py --agent` en vertel me de uitkomst.”* Bekijk samen of het commando echt is uitgevoerd. Laat de uitvoer aan de trainer zien. De checker controleert lokale vereisten, niet zelfstandig je Copilot-licentie of toolgebruik.
 
 Er zijn geen losse modelaccounts of API-sleutels nodig. Vandaag gebruiken we standaard simulatie en uitsluitend synthetische oefendata.
 
@@ -110,8 +116,9 @@ Een commando bestaat uit een programma, een opdracht en opties: in `git commit -
 | `--version` | Toon de geïnstalleerde versie | `git --version` |
 | `-e`, `--id` (winget) | Precies deze naam; welk pakket | `winget install -e --id Git.Git` |
 | `--clone` | Fork ook meteen naar je laptop halen | `gh repo fork … --clone` |
-| `uv run` | Voer een Python-script uit met de juiste Python en pakketten | `uv run check_setup.py` |
-| `--python 3.12` | Gebruik Python 3.12 | `uv run --python 3.12 check_setup.py` |
+| `py` | Start Python en voer een script uit | `py check_setup.py` |
+| `-m` (bij py) | Start een module, zoals pip of pytest | `py -m pytest exercises/ex05_review -q` |
+| `--user` | Installeer alleen voor jouw account, zonder beheerdersrechten | `py -m pip install --user pytest` |
 | `-A` | *all*: alle wijzigingen | `git add -A` |
 | `-m` | *message*: de uitleg bij een commit | `git commit -m "..."` |
 | `-c` | *create*: maak een nieuwe branch | `git switch -c fix-omzet` |
@@ -119,7 +126,7 @@ Een commando bestaat uit een programma, een opdracht en opties: in `git commit -
 | `-v` | *verbose*: toon meer, hier de adressen | `git remote -v` |
 | `--oneline -3` | Eén regel per commit, alleen de laatste drie | `git log --oneline -3` |
 | `--mode`, `--only`, `--evidence`, `--agent` | Opties van onze eigen scripts; ze kiezen een variant | `data_flow.py --mode aggregate` |
-| `-q` | *quiet*: minder uitvoer | `uv run pytest -q` |
+| `-q` | *quiet*: minder uitvoer | `py -m pytest -q` |
 
 ## Git-spiekbriefje
 
@@ -143,9 +150,9 @@ Vuistregel: **commit vóór bestandswijzigingen**. Git kan vastgelegde bestanden
 ## Lokaal oefenen
 
 ```bash
-uv run exercises/ex03_agent/agent.py "Hoeveel klanten heeft WarmteWinkel?"
-uv run evals/evals.py --only 1 13       # eigen trace onderzoeken
-uv run llm.py                          # beschikbare simulatievragen
+py exercises/ex03_agent/agent.py "Hoeveel klanten heeft WarmteWinkel?"
+py evals/evals.py --only 1 13       # eigen trace onderzoeken
+py llm.py                          # beschikbare simulatievragen
 ```
 
 **Live en simulatie zijn verschillend.** Copilot in VS Code is de live coding agent. De kleine Python-agent gebruikt `llm.py` met vaste scenario-antwoorden: de tools draaien echt, maar de modelantwoorden veranderen niet met je prompt. Scenario-evals meten implementatie en grenzen, geen modelkwaliteit. Vrije vragen stel je aan Copilot; exacte oefenvragen staan in `fixtures/scenarios.json`.

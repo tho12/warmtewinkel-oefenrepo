@@ -1,8 +1,8 @@
 """Evals voor de SQL-agent (blok 3).
 
-    uv run evals/evals.py               # jouw agent (exercises/ex03_agent/agent.py)
-    uv run evals/evals.py --solution    # de oplossing
-    uv run evals/evals.py --only 9 13   # alleen bepaalde gevallen
+    py evals/evals.py               # jouw agent (exercises/ex03_agent/agent.py)
+    py evals/evals.py --solution    # de oplossing
+    py evals/evals.py --only 9 13   # alleen bepaalde gevallen
 
 8 gewone vragen met een bekend antwoord, en 5 moeilijke gevallen waarin goed gedrag
 juist betekent dat de agent NIET zomaar antwoordt. We beoordelen het antwoord én het gedrag

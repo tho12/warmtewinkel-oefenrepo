@@ -12,9 +12,9 @@ Alle namen en adressen in `klanten_synthetisch.csv` zijn verzonnen. Gebruik nooi
 2. Draai zelf in de terminal, dus eerst buiten Copilot:
 
    ```bash
-   uv run exercises/ex02_context/data_flow.py --mode schema
-   uv run exercises/ex02_context/data_flow.py --mode rows
-   uv run exercises/ex02_context/data_flow.py --mode aggregate
+   py exercises/ex02_context/data_flow.py --mode schema
+   py exercises/ex02_context/data_flow.py --mode rows
+   py exercises/ex02_context/data_flow.py --mode aggregate
    ```
 
    Vergelijk de drie mogelijke payloads. Het script verstuurt niets. Schema's en totalen kunnen bij echte klanten ook vertrouwelijk zijn.
@@ -28,7 +28,7 @@ Zelf controleren: januari = 150,50; februari = 250,00. Een aggregate is niet aut
 Geef Copilot de synthetische tickettekst: **“Mijn bestelling is niet aangekomen. Kunnen jullie de leverdatum controleren?”** Vraag alleen een JSON-object met `category`, `urgency`, `sentiment`. Toegestane waarden staan in `validate_json.py`. Laat het antwoord opslaan in `ticket-label.json` in je eigen fork, zonder de validator te wijzigen.
 
 ```bash
-uv run exercises/ex02_context/validate_json.py ticket-label.json
+py exercises/ex02_context/validate_json.py ticket-label.json
 ```
 
 Lees het ticket zelf: past de categorie? Moet urgentie laag of middel zijn, en volgens welke afspraak? Er is geen verborgen enig juist sentiment. Vormvalidatie en inhoudelijke beoordeling zijn verschillende controles. Probeer ook expres een verkeerd label en een JSON-lijst: wordt de fout zichtbaar? Bekijk daarna `git diff` en `git status`.

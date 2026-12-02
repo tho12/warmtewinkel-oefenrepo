@@ -2,7 +2,7 @@
 
 De agent meldde: "Klaar! Ik heb de functie geïmplementeerd en tests toegevoegd. Alle tests slagen."
 
-    uv run exercises/ex05_review/revenue.py
+    py exercises/ex05_review/revenue.py
 """
 
 from __future__ import annotations

@@ -1,7 +1,7 @@
 """Controleer je setup tijdens het gezamenlijke installatieblok.
 
-    uv run check_setup.py            # zelf draaien
-    uv run check_setup.py --agent    # laat je coding agent dit draaien (bewijs dat tool calls werken)
+    py check_setup.py            # zelf draaien
+    py check_setup.py --agent    # laat je coding agent dit draaien (bewijs dat tool calls werken)
 
 Dit controleert lokale tools, database, simulatie en GitHub CLI. Geen model-API-account nodig.
 Met --agent wordt alleen lokaal .setup_ok geschreven. Toon de uitvoer aan de trainer.
@@ -104,7 +104,7 @@ def main() -> None:
         (ROOT / ".setup_ok").write_text("ok\n", encoding="utf-8")
         print("Setup-check geslaagd. Controleer in Copilot Chat dat de agent dit commando daadwerkelijk uitvoerde; --agent alleen bewijst dat niet.")
     else:
-        print("Laat nu Copilot in VS Code dit script draaien: vraag hem 'Draai `uv run check_setup.py --agent` "
+        print("Laat nu Copilot in VS Code dit script draaien: vraag hem 'Draai `py check_setup.py --agent` "
               "en vertel me de uitkomst.'")
 
 

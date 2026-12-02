@@ -4,11 +4,11 @@
 > alleen regels die je anders steeds moet herhalen. Kopieer naar `AGENTS.md` in de root en pas aan.
 
 ## Project
-Oefenrepo voor een training. Python 3.11+, beheerd met `uv`. Data staat in `data/warmtewinkel.db` (SQLite).
+Oefenrepo voor een training. Python 3.11+, gestart met `py`, zonder virtuele omgeving. Data staat in `data/warmtewinkel.db` (SQLite).
 
 ## Commando's
-- Tests: `uv run pytest -q`
-- Evals: `uv run evals/evals.py`
+- Tests: `py -m pytest -q`
+- Evals: `py evals/evals.py`
 
 ## Regels
 - Database alleen lezen. Nooit `data/warmtewinkel.db` wijzigen of opnieuw genereren.

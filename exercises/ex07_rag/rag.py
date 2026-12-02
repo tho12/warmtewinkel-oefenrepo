@@ -1,7 +1,7 @@
 """Blok 3 (optioneel) of sprint-track RAG: laat het model antwoorden uit de FAQ, mét bron.
 
-Draai:   uv run exercises/ex07_rag/rag.py "Mag ik zelf mijn radiatoren ontluchten?"
-Zoeken:  uv run exercises/ex07_rag/retrieval.py      (retrieval-evals, zonder LLM)
+Draai:   py exercises/ex07_rag/rag.py "Mag ik zelf mijn radiatoren ontluchten?"
+Zoeken:  py exercises/ex07_rag/retrieval.py      (retrieval-evals, zonder LLM)
 
 WERKWIJZE
   Zoeken en prompt bouwen gebeurt lokaal. Het script doet geen model-call.

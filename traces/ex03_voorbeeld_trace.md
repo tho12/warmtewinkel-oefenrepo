@@ -8,7 +8,7 @@ Gebruik dit als beide providers uitvallen, of om de loop stap voor stap te begri
 Je kunt dezelfde runs offline afspelen:
 
 ```bash
-uv run evals/evals.py --solution --only 1 9 12 13
+py evals/evals.py --solution --only 1 9 12 13
 ```
 
 ---
