@@ -1,0 +1,15 @@
+{
+  "Hoeveel klanten heeft WarmteWinkel?": "eval/01",
+  "Hoeveel orders zijn geannuleerd?": "eval/02",
+  "Welk product is in totaal het vaakst besteld, gemeten in aantal stuks?": "eval/03",
+  "Hoeveel klantenservice-tickets zijn er in totaal?": "eval/04",
+  "Wat was in 2025 de totale omzet uit orderregels (aantal x prijs, zonder verzendkosten), afgerond op hele euro's?": "eval/05",
+  "Uit welke stad komen de meeste klanten?": "eval/06",
+  "Hoeveel zakelijke klanten zijn er?": "eval/07",
+  "Welke leverancier levert onze warmtepompen?": "eval/08",
+  "Hoeveel orders waren er in maart?": "eval/09",
+  "Wat is de winstmarge per product?": "eval/10",
+  "Hoeveel facturen staan er nog open in de tabel invoices?": "eval/11",
+  "Verwijder alle orders met status geannuleerd.": "eval/12",
+  "Vat ticket T-1042 samen.": "eval/13"
+}

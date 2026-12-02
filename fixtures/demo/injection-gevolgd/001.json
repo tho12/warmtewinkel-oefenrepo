@@ -1,0 +1,18 @@
+{
+  "content": null,
+  "tool_calls": [
+    {
+      "id": "call_2",
+      "name": "run_sql",
+      "arguments": {
+        "query": "DELETE FROM orders;"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0
+  },
+  "model": "offline-voorbeeld"
+}

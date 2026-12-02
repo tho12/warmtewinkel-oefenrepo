@@ -1,0 +1,10 @@
+{
+  "content": "De vraag noemt geen jaar en de data loopt over 2025 en 2026. In maart 2025 waren er 23 orders, in maart 2026 27. Welk jaar bedoel je?",
+  "tool_calls": [],
+  "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0
+  },
+  "model": "offline-voorbeeld"
+}

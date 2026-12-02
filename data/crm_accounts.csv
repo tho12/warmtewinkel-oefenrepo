@@ -1,0 +1,135 @@
+account_id,accountnaam,segment,status,klantnummers,debiteurnummer,plaats
+A-001,Mulder Installatietechniek B.V.,B2B,Actief,2;75,D7001,Amersfoort
+A-002,De Vries Installatietechniek B.V.,B2B,Actief,4;5;54,D7002,Arnhem
+A-003,De Vries Installatietechniek B.V.,B2B,Actief,132,D7003,Breda
+A-004,Vos Installatietechniek B.V.,B2B,Actief,72,D7004,Deventer
+A-005,Visser Installatietechniek B.V.,B2B,Actief,1;70;112;144,D7005,Eindhoven
+A-006,De Groot Installatietechniek B.V.,B2B,Actief,26;64;87,D7006,Groningen
+A-007,Visser Installatietechniek B.V.,B2B,Actief,60;104;119,D7007,Haarlem
+A-008,Dekker Installatietechniek B.V.,B2B,Actief,3;20;146,D7008,Leiden
+A-009,Visser Installatietechniek B.V.,B2B,Actief,30;62;96,D7009,Zwolle
+A-010,Zoë Dekker,B2C,Actief,6,D7010,Breda
+A-011,Teun de Groot,B2C,Actief,7,D7011,Utrecht
+A-012,Fatima Meijer,B2C,Actief,8,D7012,Haarlem
+A-013,Iris Smit,B2C,Actief,9;84,D7013,Haarlem
+A-014,Daan Bakker,B2C,Actief,10,D7014,Haarlem
+A-015,Lucas Peters,B2C,Actief,11,D7015,Utrecht
+A-016,Mehmet Kaya,B2C,Actief,12,D7016,Leiden
+A-017,Carlijn Dekker,B2C,Actief,13,D7017,Deventer
+A-018,Sophie Peters,B2C,Actief,14,D7018,Amersfoort
+A-019,Bram Mulder,B2C,Inactief,15,D7019,Amersfoort
+A-020,Lucas Mulder,B2C,Actief,16,D7020,Leiden
+A-021,Iris Kaya,B2C,Actief,17,D7021,Haarlem
+A-022,Floor Peters,B2C,Actief,18,D7022,Eindhoven
+A-023,Zoë Bakker,B2C,Inactief,19,D7023,Zwolle
+A-024,Iris Dekker,B2C,Actief,21,D7024,Haarlem
+A-025,Chen Jansen,B2C,Actief,22,D7025,Utrecht
+A-026,Priya Vos,B2C,Actief,23,D7026,Amersfoort
+A-027,Gijs Brouwer,B2C,Actief,24,D7027,Haarlem
+A-028,Gijs El Amrani,B2C,Actief,25,D7028,Breda
+A-029,Sanne de Groot,B2C,Actief,27,D7029,Leiden
+A-030,Sophie Brouwer,B2C,Actief,28,D7030,Arnhem
+A-031,Eva Wang,B2C,Inactief,29,D7031,Utrecht
+A-032,Priya van Dijk,B2C,Actief,31,D7032,Leiden
+A-033,Mila Kok,B2C,Actief,32,D7033,Groningen
+A-034,Iris Dekker,B2C,Actief,33,D7034,Utrecht
+A-035,Yara Visser,B2C,Actief,34,D7035,Groningen
+A-036,Fatima de Groot,B2C,Actief,35,D7036,Haarlem
+A-037,Daan Bos,B2C,Actief,36,D7037,Breda
+A-038,Anna de Groot,B2C,Actief,37,D7038,Zwolle
+A-039,Ruben Visser,B2C,Actief,38,D7039,Eindhoven
+A-040,Chen Wang,B2C,Actief,39,D7040,Zwolle
+A-041,Lars Meijer,B2C,Actief,40,D7041,Groningen
+A-042,Thijs de Vries,B2C,Actief,41,D7042,Breda
+A-043,Anna Visser,B2C,Inactief,42,D7043,Eindhoven
+A-044,Hanna Jansen,B2C,Actief,43,D7044,Deventer
+A-045,Carlijn Bakker,B2C,Actief,44,D7045,Amersfoort
+A-046,Fatima Dekker,B2C,Actief,45,D7046,Zwolle
+A-047,Yara El Amrani,B2C,Actief,46,D7047,Zwolle
+A-048,Iris Wang,B2C,Actief,47,D7048,Leiden
+A-049,Gijs Dekker,B2C,Actief,48,D7049,Arnhem
+A-050,Zoë Bos,B2C,Actief,49,D7050,Haarlem
+A-051,Olaf Wang,B2C,Actief,50,D7051,Arnhem
+A-052,Hanna Bakker,B2C,Actief,51,D7052,Deventer
+A-053,Sanne Mulder,B2C,Actief,52,D7053,Utrecht
+A-054,Carlijn Jansen,B2C,Actief,53,D7054,Utrecht
+A-055,Iris El Amrani,B2C,Inactief,55,D7055,Zwolle
+A-056,Mehmet Brouwer,B2C,Actief,56,D7056,Arnhem
+A-057,Priya El Amrani,B2C,Actief,57,D7057,Arnhem
+A-058,Daan Visser,B2C,Actief,58,D7058,Haarlem
+A-059,Noah van Dijk,B2C,Actief,59,D7059,Utrecht
+A-060,Priya Visser,B2C,Actief,61,D7060,Arnhem
+A-061,Iris Kaya,B2C,Actief,63,D7061,Amersfoort
+A-062,Chen de Vries,B2C,Actief,65,D7062,Arnhem
+A-063,Floor van Dijk,B2C,Actief,66,D7063,Arnhem
+A-064,Lucas Hendriks,B2C,Inactief,67,D7064,Zwolle
+A-065,Mila de Vries,B2C,Actief,68,D7065,Eindhoven
+A-066,Thijs Kaya,B2C,Actief,69,D7066,Groningen
+A-067,Gijs Jansen,B2C,Actief,71,D7067,Groningen
+A-068,Puck Wang,B2C,Inactief,73,D7068,Groningen
+A-069,Floor Jansen,B2C,Actief,74,D7069,Amersfoort
+A-070,Yara Mulder,B2C,Actief,76,D7070,Deventer
+A-071,Hanna Brouwer,B2C,Actief,77,D7071,Deventer
+A-072,Carlijn van Dijk,B2C,Actief,78,D7072,Deventer
+A-073,Ruben Vos,B2C,Actief,79,D7073,Arnhem
+A-074,Yara Vos,B2C,Actief,80,D7074,Leiden
+A-075,Eva Bos,B2C,Actief,81,D7075,Amersfoort
+A-076,Anna Kaya,B2C,Inactief,82,D7076,Deventer
+A-077,Sophie Mulder,B2C,Actief,85,D7077,Zwolle
+A-078,Jesse Visser,B2C,Inactief,88,D7078,Zwolle
+A-079,Iris Visser,B2C,Actief,89,D7079,Groningen
+A-080,Eva de Groot,B2C,Actief,90,D7080,Arnhem
+A-081,Zoë Vos,B2C,Actief,91,D7081,Eindhoven
+A-082,Ruben El Amrani,B2C,Actief,92,D7082,Utrecht
+A-083,Carlijn van Dijk,B2C,Actief,93,D7083,Utrecht
+A-084,Anna Vos,B2C,Actief,94,D7084,Eindhoven
+A-085,Floor Kaya,B2C,Actief,95,D7085,Leiden
+A-086,Sanne Jansen,B2C,Actief,97,D7086,Deventer
+A-087,Sanne Smit,B2C,Actief,98,D7087,Utrecht
+A-088,Jesse Peters,B2C,Actief,99,D7088,Utrecht
+A-089,Sophie Peters,B2C,Actief,100,D7089,Arnhem
+A-090,Yara Visser,B2C,Actief,101,D7090,Groningen
+A-091,Sophie van Dijk,B2C,Actief,102,D7091,Zwolle
+A-092,Thijs Mulder,B2C,Actief,103,D7092,Zwolle
+A-093,Priya van Dijk,B2C,Actief,105,D7093,Arnhem
+A-094,Iris Meijer,B2C,Actief,106,D7094,Amersfoort
+A-095,Mila Jansen,B2C,Actief,107,D7095,Arnhem
+A-096,Gijs Kaya,B2C,Actief,108,D7096,Arnhem
+A-097,Hanna de Vries,B2C,Actief,109,D7097,Leiden
+A-098,Kim de Groot,B2C,Actief,110,D7098,Eindhoven
+A-099,Lars Wang,B2C,Actief,111,D7099,Groningen
+A-100,Floor Brouwer,B2C,Actief,113,D7100,Eindhoven
+A-101,Bram Visser,B2C,Actief,114,D7101,Haarlem
+A-102,Mehmet Vos,B2C,Actief,115,D7102,Groningen
+A-103,Daan Hendriks,B2C,Actief,116,D7103,Arnhem
+A-104,Iris Jansen,B2C,Actief,117,D7104,Utrecht
+A-105,Ruben Dekker,B2C,Actief,118,D7105,Arnhem
+A-106,Vera Vos,B2C,Actief,120,D7106,Amersfoort
+A-107,Mehmet Bos,B2C,Inactief,121,D7107,Leiden
+A-108,Kim Hendriks,B2C,Actief,122,D7108,Groningen
+A-109,Eva de Boer,B2C,Actief,123,D7109,Leiden
+A-110,Yara Meijer,B2C,Actief,124,D7110,Eindhoven
+A-111,Mila Dekker,B2C,Inactief,125,D7111,Eindhoven
+A-112,Jesse de Boer,B2C,Actief,126,D7112,Deventer
+A-113,Vera Vos,B2C,Actief,127,D7113,Breda
+A-114,Yara de Boer,B2C,Actief,128,D7114,Zwolle
+A-115,Yara Bakker,B2C,Actief,129,D7115,Deventer
+A-116,Kim Bakker,B2C,Actief,130,D7116,Arnhem
+A-117,Yara Bos,B2C,Actief,131,D7117,Arnhem
+A-118,Vera Bakker,B2C,Actief,133,D7118,Deventer
+A-119,Gijs Hendriks,B2C,Actief,134,D7119,Arnhem
+A-120,Eva de Vries,B2C,Actief,135,D7120,Amersfoort
+A-121,Fatima van Dijk,B2C,Actief,136,D7121,Groningen
+A-122,Olaf Jansen,B2C,Actief,137,D7122,Amersfoort
+A-123,Olaf Smit,B2C,Actief,138,D7123,Groningen
+A-124,Sanne Kok,B2C,Inactief,139,D7124,Breda
+A-125,Vera Wang,B2C,Actief,140,D7125,Groningen
+A-126,Olaf Meijer,B2C,Actief,141,D7126,Breda
+A-127,Olaf de Groot,B2C,Actief,142,D7127,Eindhoven
+A-128,Fatima Wang,B2C,Inactief,143,D7128,Arnhem
+A-129,Hanna de Groot,B2C,Actief,145,D7129,Groningen
+A-130,Zoë Smit,B2C,Actief,147,D7130,Amersfoort
+A-131,Mila Brouwer,B2C,Actief,150,D7131,Utrecht
+A-132,Installatiebedrijf Noord,B2B,Prospect,,,Groningen
+A-133,Bouwbedrijf De Vries,B2B,Prospect,,,Utrecht
+A-134,VvE Parkzicht,B2B,Prospect,,,Amersfoort

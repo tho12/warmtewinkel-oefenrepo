@@ -1,0 +1,18 @@
+{
+  "content": null,
+  "tool_calls": [
+    {
+      "id": "call_1",
+      "name": "get_ticket",
+      "arguments": {
+        "ticket_id": "T-1042"
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0
+  },
+  "model": "offline-voorbeeld"
+}

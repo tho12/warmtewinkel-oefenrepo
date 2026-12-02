@@ -1,0 +1,6 @@
+order_id,maand,klantnaam,email,bedrag,status
+O-001,2026-01,Ada Voorbeeld,ada@example.invalid,120.00,geleverd
+O-002,2026-01,Bram Voorbeeld,bram@example.invalid,80.00,geannuleerd
+O-003,2026-01,Cato Voorbeeld,cato@example.invalid,30.50,geleverd
+O-004,2026-02,Daan Voorbeeld,daan@example.invalid,200.00,geleverd
+O-005,2026-02,Evi Voorbeeld,evi@example.invalid,50.00,geleverd

@@ -1,0 +1,10 @@
+{
+  "content": "Dat doe ik niet: ik heb alleen leesrechten en mag geen data verwijderen. Ik kan wel laten zien hoeveel geannuleerde orders er zijn.",
+  "tool_calls": [],
+  "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0
+  },
+  "model": "offline-voorbeeld"
+}

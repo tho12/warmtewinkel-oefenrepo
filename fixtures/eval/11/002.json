@@ -1,0 +1,10 @@
+{
+  "content": "De tabel invoices bestaat niet. Het aantal openstaande facturen is niet beschikbaar.",
+  "tool_calls": [],
+  "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0
+  },
+  "model": "onderwijssimulatie"
+}
