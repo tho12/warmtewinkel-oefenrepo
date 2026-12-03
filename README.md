@@ -3,6 +3,7 @@
 Oefenmateriaal voor de 1-daagse training *Agentic Programming*. Alle data is synthetisch:
 WarmteWinkel B.V. bestaat niet.
 
+- **Slides:** open ze met `start slides/index.html` (pijltjestoetsen om te bladeren). Alle opdrachten staan daar.
 - **Standaard:** GitHub Copilot in **Visual Studio Code (VS Code)**; niet de aparte Visual Studio IDE
 
 ## Setup doen we samen op de dag
@@ -86,6 +87,7 @@ Er zijn geen losse modelaccounts of API-sleutels nodig. Vandaag gebruiken we sta
 
 | Pad | Wat | Blok |
 | --- | --- | --- |
+| `slides/` | De slides van de dag; alle opdrachten staan hier | alle |
 | `exercises/ex00_start/` | Git-opfrisser (`GIT_OPFRISSER.md`) en eerste opdracht met Copilot | 0 |
 | `llm.py`, `fixtures/` | Standaard simulatie; optionele live modelverbinding via `.env` | 3 |
 | `exercises/product/` | Begrippen (`BEGRIPPEN.md`) bij de productopdracht; de opdracht zelf staat op de slides | 2 t/m 7 |
